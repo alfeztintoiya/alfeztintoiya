@@ -33,31 +33,6 @@ class Alfez:
 
 ---
 
-## What lives in my head
-
-```mermaid
-mindmap
-  root((Alfez))
-    AI
-      Agents
-      MCP
-      LLMs
-    Backend
-      FastAPI
-      Node.js
-      Databases
-    Problem Solving
-      DSA
-      C++
-      Contests
-    Always Learning
-      System Design
-      AI Infrastructure
-      Distributed Systems
-```
-
----
-
 ## Toolbox
 
 <div align="center">
